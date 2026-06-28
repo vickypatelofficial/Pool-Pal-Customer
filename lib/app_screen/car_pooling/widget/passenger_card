@@ -1,0 +1,101 @@
+import 'package:flutter/material.dart';
+import 'package:poolpal/utills/app_fonts.dart';
+ 
+import 'package:google_fonts/google_fonts.dart';
+import 'package:get/get.dart';
+import '../view/passenger_details_screen.dart';
+import 'package:poolpal/common_code/colore_screen.dart';
+
+
+class PassengerCard extends StatelessWidget {
+  const PassengerCard({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Card(
+      color: theamcolor.withOpacity(0.1), // light blue background
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+      elevation: 0,
+      child: Padding(
+        padding: const EdgeInsets.all(16.0),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+             Text(
+              'Passengers',
+              style: TextStyle(
+                      fontFamily: AppFonts.fontFamily,fontWeight: FontWeight.bold, fontSize: 16),
+            ),
+            const SizedBox(height: 12),
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.center,
+              children: [
+                // Profile image
+                const CircleAvatar(
+                  radius: 20,
+                  backgroundColor: Colors.grey,
+                  child: Icon(Icons.person, color: Colors.white, size: 24),
+                ),
+                const SizedBox(width: 12),
+
+                // Name and route
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                       Text(
+                        'Sumanth',
+                        style: TextStyle(
+                      fontFamily: AppFonts.fontFamily,
+                            fontWeight: FontWeight.bold, fontSize: 14),
+                      ),
+                      const SizedBox(height: 2),
+                      Row(
+                        children:  [
+                          Text('Hitech city',
+                              style: TextStyle(
+                      fontFamily: AppFonts.fontFamily,
+                                  color: Colors.black54, fontSize: 12)),
+                          SizedBox(width: 4),
+                          Icon(Icons.arrow_right_alt,
+                              size: 16, color: Colors.black54),
+                          SizedBox(width: 4),
+                          Text('Madhapur',
+                              style: TextStyle(
+                      fontFamily: AppFonts.fontFamily,
+                                  color: Colors.black54, fontSize: 12)),
+                        ],
+                      ),
+                    ],
+                  ),
+                ),
+
+                // View details
+                InkWell(
+                  onTap: () {
+                  Get.to(()=>PassengerDetailsScreen());
+                  },
+                  child: Row(
+                    children:  [
+                      Text(
+                        'View Details',
+                        style: TextStyle(
+                      fontFamily: AppFonts.fontFamily,
+                            color: Colors.blue,
+                            fontSize: 12,
+                            fontWeight: FontWeight.bold),
+                      ),
+                      SizedBox(width: 4),
+                      Icon(Icons.chevron_right,
+                          size: 18, color: Colors.blue),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}

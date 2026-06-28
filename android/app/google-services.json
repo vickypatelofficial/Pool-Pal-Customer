@@ -1,0 +1,114 @@
+{
+  "project_info": {
+    "project_number": "1011949793375",
+    "project_id": "poolpal-ride-share",
+    "storage_bucket": "poolpal-ride-share.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1011949793375:android:2ec93ee1bce1970f192bea",
+        "android_client_info": {
+          "package_name": "com.poolpal.driver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1011949793375-50k2j31ho8pqjvrp1kcrlvlko8t1cme5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.poolpal.driver",
+            "certificate_hash": "0fae09d104137a8dd4e73e8631b2752808bbf0b2"
+          }
+        },
+        {
+          "client_id": "1011949793375-9ds0kjuo126babakkok5kb6r78mviapd.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.poolpal.driver",
+            "certificate_hash": "82645776fb620f13e2add110ccf382eec2a2121f"
+          }
+        },
+        {
+          "client_id": "1011949793375-575toc8mj6otr0ati7p228sp8ugq5iff.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAs6w_ymk9yAqUCP6cnCPRJgIfwIAqL43I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1011949793375-575toc8mj6otr0ati7p228sp8ugq5iff.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1011949793375-94k22r3idh5fr3nneljbjjo86e7g27sb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.poolpal.userapp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1011949793375:android:e73c82cf16e969c3192bea",
+        "android_client_info": {
+          "package_name": "com.poolpal.userapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1011949793375-a7t0o9ube1oe4gta1mbndua0o07go67g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.poolpal.userapp",
+            "certificate_hash": "0fae09d104137a8dd4e73e8631b2752808bbf0b2"
+          }
+        },
+        {
+          "client_id": "1011949793375-h8fourolldim52tu8vvkouh2pkh4pe8b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.poolpal.userapp",
+            "certificate_hash": "82645776fb620f13e2add110ccf382eec2a2121f"
+          }
+        },
+        {
+          "client_id": "1011949793375-575toc8mj6otr0ati7p228sp8ugq5iff.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAs6w_ymk9yAqUCP6cnCPRJgIfwIAqL43I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1011949793375-575toc8mj6otr0ati7p228sp8ugq5iff.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1011949793375-94k22r3idh5fr3nneljbjjo86e7g27sb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.poolpal.userapp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

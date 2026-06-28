@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+	<dict>
+		<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+	<key>LSApplicationQueriesSchemes</key>
+		<array>
+			<string>tez</string>
+			<string>phonepe</string>
+			<string>paytmmp</string>
+			<string>bhim</string>
+			<string>credpay</string>
+			<string>upi</string>
+			<string>comgooglemaps</string>
+			<string>maps</string>
+		</array>
+		<key>CFBundleURLTypes</key>
+		<array>
+			<dict>
+				<key>CFBundleTypeRole</key>
+				<string>Editor</string>
+				<key>CFBundleURLSchemes</key>
+				<array>
+					<string>razorpay</string>
+				</array>
+			</dict>
+			<dict>
+				<key>CFBundleTypeRole</key>
+				<string>Viewer</string>
+				<key>CFBundleURLSchemes</key>
+				<array>
+					<string>poolpal</string>
+				</array>
+			</dict>
+		</array>
+		<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+		<string>PoolPal uses your location to show your position on the map, set your pickup point, and match you with nearby drivers. For example, when you book a ride your current location is used as the default pickup address.</string>
+		<key>NSPhotoLibraryUsageDescription</key>
+		<string>PoolPal accesses your photo library so you can choose a profile picture. For example, you can select a photo from your library to set as your account profile image.</string>
+		<key>NSCameraUsageDescription</key>
+		<string>PoolPal uses your camera so you can take a photo to set as your profile picture. For example, you can capture a new photo directly within the app and use it as your account avatar.</string>
+		<key>NSPhotoLibraryAddUsageDescription</key>
+		<string>PoolPal saves ride-related images to your photo library. For example, trip map screenshots may be saved to your Photos app for your reference.</string>
+		<key>NSLocationWhenInUseUsageDescription</key>
+		<string>PoolPal uses your location while the app is open to place the pickup pin on the map and find drivers near you. For example, opening the booking screen will center the map on your current location so you can confirm your pickup point.</string>
+		<key>NSLocationAlwaysUsageDescription</key>
+		<string>PoolPal uses your location in the background to share your real-time position with your driver during an active ride. For example, your driver can see your location on their map even if you switch to another app mid-trip.</string>
+		<key>NSLocationTemporaryUsageDescriptionDictionary</key>
+		<dict>
+			<key>PoolPalPreciseLocation</key>
+			<string>PoolPal needs your precise location to accurately place the pickup pin and match you with nearby drivers.</string>
+		</dict>
+		<key>NSContactsUsageDescription</key>
+		<string>This app requires contact access to let you pick emergency contacts.</string>
+		<key>CFBundleDevelopmentRegion</key>
+		<string>$(DEVELOPMENT_LANGUAGE)</string>
+		<key>CFBundleDisplayName</key>
+		<string>PoolPal</string>
+		<key>CFBundleExecutable</key>
+		<string>$(EXECUTABLE_NAME)</string>
+		<key>CFBundleIdentifier</key>
+		<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+		<key>CFBundleInfoDictionaryVersion</key>
+		<string>6.0</string>
+		<key>CFBundleName</key>
+		<string>PoolPal</string>
+		<key>CFBundlePackageType</key>
+		<string>APPL</string>
+		<key>CFBundleShortVersionString</key>
+		<string>$(FLUTTER_BUILD_NAME)</string>
+		<key>CFBundleSignature</key>
+		<string>????</string>
+		<key>CFBundleVersion</key>
+		<string>$(FLUTTER_BUILD_NUMBER)</string>
+		<key>LSRequiresIPhoneOS</key>
+		<true/>
+		<key>UILaunchStoryboardName</key>
+		<string>LaunchScreen</string>
+		<key>UIMainStoryboardFile</key>
+		<string>Main</string>
+		<key>UISupportedInterfaceOrientations</key>
+		<array>
+			<string>UIInterfaceOrientationPortrait</string>
+			<string>UIInterfaceOrientationLandscapeLeft</string>
+			<string>UIInterfaceOrientationLandscapeRight</string>
+		</array>
+		<key>UISupportedInterfaceOrientations~ipad</key>
+		<array>
+			<string>UIInterfaceOrientationPortrait</string>
+			<string>UIInterfaceOrientationPortraitUpsideDown</string>
+			<string>UIInterfaceOrientationLandscapeLeft</string>
+			<string>UIInterfaceOrientationLandscapeRight</string>
+		</array>
+		<key>CADisableMinimumFrameDurationOnPhone</key>
+		<true/>
+		<key>UIApplicationSupportsIndirectInputEvents</key>
+		<true/>
+		<key>UIStatusBarHidden</key>
+		<true/>
+		<key>UIViewControllerBasedStatusBarAppearance</key>
+		<false/>
+	</dict>
+</plist>

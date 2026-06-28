@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>1011949793375-94k22r3idh5fr3nneljbjjo86e7g27sb.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.1011949793375-94k22r3idh5fr3nneljbjjo86e7g27sb</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>1011949793375-50k2j31ho8pqjvrp1kcrlvlko8t1cme5.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDph09HW-QmPXSyNo_jEYJCcaEsrXWZY6A</string>
+	<key>GCM_SENDER_ID</key>
+	<string>1011949793375</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.poolpal.userapp</string>
+	<key>PROJECT_ID</key>
+	<string>poolpal-ride-share</string>
+	<key>STORAGE_BUCKET</key>
+	<string>poolpal-ride-share.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:1011949793375:ios:9902695ea25125d8192bea</string>
+</dict>
+</plist>

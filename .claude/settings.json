@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls /Users/ramprasadsreerama/Development/Pool-Pal-Customer/lib/app_screen/*.dart)",
+      "WebFetch(domain:medium.com)",
+      "WebFetch(domain:www.figma.com)",
+      "WebFetch(domain:dev.to)",
+      "WebFetch(domain:mobbin.com)",
+      "WebFetch(domain:www.nngroup.com)",
+      "WebFetch(domain:m2.material.io)",
+      "WebFetch(domain:dribbble.com)",
+      "WebFetch(domain:www.behance.net)",
+      "WebFetch(domain:uxplanet.org)",
+      "WebFetch(domain:uxdesign.cc)",
+      "Bash(python3 -)",
+      "Bash(grep -n \"// ── end of sheet\\\\|// end DraggableScrollable\\\\|^              \\),$\\\\|^            \\),\\\\s*$\" /Users/ramprasadsreerama/Development/Pool-Pal-Customer/lib/app_screen/driver_detail_screen.dart)",
+      "Bash(grep -A5 \"name: shared_preferences$\" pubspec.lock)",
+      "Bash(git log:*)",
+      "Bash(mkdir -p /tmp/nav-research)",
+      "Bash(curl -sL \"https://pub.dev/packages/google_navigation_flutter\" -o pubdev.html)",
+      "Bash(python3 -c \"import sys; data=sys.stdin.read\\(\\); print\\(repr\\(data[:200]\\)\\)\")",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(f'{len\\(d\\)} rules'\\); [print\\(r.get\\('featureType','global'\\), r.get\\('elementType',''\\), [s for s in r.get\\('stylers',[]\\)]\\) for r in d[:5]]\")",
+      "Bash(awk -F: 'NR>=1')",
+      "Read(//Users/ramprasadsreerama/Development/Pool-Pal-Customer/**)",
+      "Read(//Users/ramprasadsreerama/Development/Pool-Pal-Customer/NR>=4519 && /fontSize:/**)",
+      "Bash(./gradlew --stop)"
+    ],
+    "additionalDirectories": [
+      "/Users/ramprasadsreerama/Development/Pool-Pal-Driver/lib/screen/map",
+      "/Users/ramprasadsreerama/Development/Pool-Pal-Driver/android/app/src/main/kotlin/com/poolpal/driver",
+      "/Users/ramprasadsreerama/Development/Pool-Pal-Driver/i_theme",
+      "/Users/ramprasadsreerama/Development/poolpal-backend/views/partials",
+      "/Users/ramprasadsreerama/Development/Pool-Pal-Driver/android/app/src/main/res/values-v31",
+      "/Users/ramprasadsreerama/Development/Pool-Pal-Driver/android/app/src/main/res/values-night-v31",
+      "/Users/ramprasadsreerama/Development/poolpal-backend/route_mobile"
+    ]
+  }
+}
